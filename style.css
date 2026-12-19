@@ -1,0 +1,358 @@
+:root {
+  --text-color: #1a1c20;
+  --link-color: #4a76ee;
+  --background-color: #eeeff1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--background-color);
+}
+
+a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+/* NAV-BAR */
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  height: 85px;
+}
+
+nav .left a {
+  color: var(--text-color);
+  font-size: 22px;
+  font-weight: 600;
+}
+
+nav .right a {
+  color: var(--text-color);
+  margin: 0 20px;
+}
+
+nav .right a:last-child {
+  color: var(--background-color);
+  background-color: var(--text-color);
+  padding: 5 50px;
+  border-radius: 5px;
+}
+
+nav .right a span {
+  margin-left: 5px;
+}
+
+/* SECTION -1  Hero */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  margin: 50px 0;
+  gap: 40px;
+  margin: 100px;
+}
+.hero-section .text h2 {
+  font-size: 45px;
+}
+.hero-section .text {
+  flex: 5;
+  .hero-section .text p {
+    font-size: 20px;
+  }
+}
+.hero-section .head-shot {
+  flex: 1;
+  transition: 5s;
+  justify-content: right;
+}
+.hero-section .head-shot img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  padding: 5 50px;
+  display: block;
+}
+.hero-section .head-shot img:hover {
+  border: 5px solid;
+}
+
+.hero-section .link {
+  font-size: 17.7px;
+  padding: 20px 20px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.hero-section .link a {
+  color: var(--link-color);
+  margin-right: 10px;
+  border: 1.8px solid var(--link-color);
+  border-radius: 6px;
+  margin-bottom: 10px;
+  transition: 0.2s;
+}
+.hero-section .text .link a:hover {
+  color: var(--text-color);
+  border: 2px solid var(--text-color);
+}
+
+/* SECTION -2 SKILLS*/
+.skill-section {
+  justify-content: center;
+  padding: 0 20px;
+  gap: 10px;
+  font-size: 17.5px;
+}
+.skill-section h2 {
+  font-size: 40px;
+  text-align: center;
+  font-weight: 400;
+}
+.skill-section .text {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.skill-section .cells {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-section .cells .cell {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+  padding: 20px;
+  min-width: 120px;
+  border: 1px solid #d5d5d5;
+  border-radius: 5px;
+}
+
+.skill-section .cell img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  display: block;
+  margin: 1px;
+  border-radius: 2px;
+}
+
+.skill-section .cell span {
+  margin: 0;
+  font-weight: 500px;
+}
+
+/* SECTION3: TESTIMONY */
+.testimony-section {
+  padding: 0 50px;
+  margin-bottom: 100px;
+  font-size: 18.5x;
+}
+.testimony-section h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.testimony-section .group {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.testimony-section .personal-details p {
+  font-weight: 600;
+}
+.testimony-section .personal-details p:last-child {
+  font-weight: normal;
+}
+.testimony-section .text {
+  flex: 8;
+}
+.testimony-section .personal-details {
+  text-align: center;
+  flex: 2;
+}
+
+.testimony-section .group .personal-details img {
+  height: 190px;
+  width: 190px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+/*SECTION 4: Contact */
+.contact-section {
+  padding: 0 50px;
+  font-size: 17.5;
+  margin: 100px;
+}
+
+.contact-section .group {
+  display: flex;
+  gap: 50px;
+}
+
+.contact-section .text {
+  flex: 3;
+}
+.contact-section form {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+}
+.contact-section h2 {
+  margin-bottom: 30px;
+  font-size: 35px;
+}
+
+.contact-section .group form input,
+.contact-section .group form textarea {
+  font-family: "Poppins", sans-serif;
+  border: 2px solid var(--link-color);
+  border-radius: 6px;
+  background-color: transparent;
+  margin-bottom: 15px;
+  padding: 10px;
+  outline: none;
+  resize: vertical;
+}
+
+.contact-section .group form button {
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  color: white;
+  background-color: green;
+  height: 50px;
+  border: none;
+  cursor: pointer;
+  transition: 0.1s;
+}
+.contact-section .group form button:hover {
+  filter: brightness(0.9);
+}
+
+@media (max-width: 750px) {
+  /* HERO SECTION */
+  .hero-section {
+    flex-direction: column-reverse;
+    font-size: 20px;
+    margin-right: 50px;
+    align-items: left;
+    padding: 0 20px;
+    margin: 10px;
+  }
+
+  .hero-section .link a {
+    font-size: 10px;
+    padding: 2px 2px;
+    margin-right: 2.5px;
+  }
+  .hero-section .text {
+    font-size: 15px;
+  }
+  .hero-section .text h2 {
+    font-size: 20px;
+  }
+  .hero-section .head-shot img {
+    height: 190px;
+    width: 190px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  /* SECTION-4 */
+  .contact-section {
+    padding: 0 20px;
+    margin: 50px 0;
+  }
+
+  .contact-section h2 {
+    font-size: 27px;
+    margin-bottom: 20px;
+  }
+  .contact-section .group {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .contact-section h2 {
+    font-size: 27px;
+  }
+}
+
+@media (max-width: 600px) {
+  /* NAV BAR  */
+  nav {
+    padding: 0 20px;
+  }
+
+  nav .right a {
+    font-size: 22px;
+  }
+
+  nav .right a:last-child {
+    font-size: 5;
+    color: var(--text-color);
+    background-color: transparent;
+    padding: 0;
+  }
+
+  nav .right a span {
+    display: none;
+  }
+
+  /*SECTION -2: Skills*/
+  .skill-section h2 {
+    font-size: 26px;
+    font-weight: 270px;
+  }
+  .skill-section .text {
+    margin-bottom: 10px;
+    font-size: 15px;
+  }
+
+  .skill-section .cells .cell img {
+    width: 25px;
+    height: 25px;
+  }
+  .skill-section .cell span {
+    font-weight: 3000;
+    font-size: 13px;
+  }
+
+  .skill-section .cells .cell {
+    padding: 10px;
+    border: 0.5px solid #d5d5d5;
+    border-radius: 5px;
+    min-width: 100px;
+  }
+  /*SECTION : TESTIMONY  */
+  .testimony-section {
+    font-size: 16px;
+    text-align: center;
+  }
+  .testimony-section .group {
+    flex-direction: column;
+  }
+  .testimony-section .group .personal-details img {
+    height: 130px;
+    width: 130px;
+  }
+}

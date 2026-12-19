@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <title>Port-folio</title>
+  </head>
+  <!-- NAV BAR -->
+  <nav>
+    <div class="left">
+      <a href="/"> Christopher Mwita</a>
+    </div>
+
+    <div class="right">
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-github"></i>
+        <span>Github</span>
+      </a>
+
+      <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-linkedin"></i>
+        <span>Linkedin</span>
+      </a>
+
+      <a
+        href="mailto:christopherjospeh902@gmail.com"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <i class="fa-regular fa-envelope"></i>
+        <span>Email</span>
+      </a>
+    </div>
+  </nav>
+
+  <body>
+    <main class="">
+      <!-- SECTION 1: Hero -->
+      <section class="hero-section">
+        <div class="text">
+          <h2>Christopher Mwita</h2>
+          <p>
+            I'm Chris, a software developer and entrepreneur from Tanzania. I
+            build modern websites and practical software solutions that help
+            businesses grow. I combine programming, creativity, and business
+            thinking to solve real-world problems. **I believe in building
+            useful technology, creating opportunities, and turning ideas into
+            reality.**
+          </p>
+
+          <div class="link">
+            <a href="#skills">
+              <i class="fa-solid fa-laptop-code"></i>
+              <span>Skills</span>
+            </a>
+            <a href="#testimony">
+              <i class="fa-solid fa-pen"></i>
+              <span>Testimony</span>
+            </a>
+            <a href="#contacts">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Contacts</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="head-shot">
+          <img src="images/markup_464946~5.jpg" alt="Christopher Mwita" />
+        </div>
+      </section>
+
+      <!-- SECTION 2: SKills -->
+      <section id="skills" class="skill-section">
+        <h2>Skills</h2>
+        <div class="text">
+          I work with Python, HTML, CSS, JavaScript, and FastAPI to build
+          responsive websites and backend applications. I use Python and FastAPI
+          for application logic and API development, while HTML, CSS, and
+          JavaScript bring websites to life. My focus is on writing clean,
+          functional code and building practical solutions to real-world
+          problems. I approach each project by understanding its requirements,
+          breaking down challenges, and choosing the right tools to get the job
+          done.
+        </div>
+        <div class="cells">
+          <div class="cell">
+            <img src="images/1797479605609.jpg" alt="html logo" />
+            <span>HTML</span>
+          </div>
+
+          <div class="cell">
+            <img src="images/1797479602791.jpg" alt="css logo" />
+            <span>CSS</span>
+          </div>
+
+          <div class="cell">
+            <img src="images/1797481336051.jpg" alt="python logo" />
+            <span>PYTHON</span>
+          </div>
+
+          <div class="cell">
+            <img src="images/1797479595026.jpg" alt="javascript logo" />
+            <span>JAVASCRIPT</span>
+          </div>
+          <div class="cell">
+            <img src="images/1797479598392.jpg" alt="fast api logo" />
+            <span>FastAPI</span>
+          </div>
+          <div class="cell" alt="">
+            <img src="images/1797479600649.jpg " alt="sql logo" />
+            <span>SQL</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: Testimony -->
+      <section id="testimony" class="testimony-section">
+        <h2>Testimony</h2>
+        <div class="group">
+          <div class="personal-details">
+            <img src="images/markup_464946~5.jpg" alt="testimony image" />
+            <p>Christovao</p>
+            <p>CEO of ARZO company</p>
+          </div>
+          <div class="text">
+            <p>
+              "Chris is dedicated, creative, and committed to delivering quality
+              work. He approaches challenges with a problem-solving mindset and
+              consistently shows a willingness to learn and improve. His passion
+              for technology and attention to detail make him a valuable person
+              to work with."
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: Contact -->
+      <section id="contacts" class="contact-section">
+        <h2>Contacts</h2>
+        <div class="group">
+          <div class="text">
+            <p>
+              Interested in working together? Fill out the contact form and send
+              me a message. I'll get back to you as soon as possible. Whether
+              you have a project , a business idea, or an opportunity to
+              collaborate, I'd be glad to hear from you.
+            </p>
+          </div>
+          <form id="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required />
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required />
+
+            <label for="message">Message:</label>
+            <textarea id="message" column="30" rows="10" required></textarea>
+            <button type="submit">Send to Whatsapp</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
